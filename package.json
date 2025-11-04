@@ -3,14 +3,15 @@
   "displayName": "Copy Git Provider URL",
   "description": "Copy git provider URLs for the current file at current hash, branch, or trunk",
   "version": "0.0.1",
-  "publisher": "local",
+  "publisher": "tbremer",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tombremer/copy-git-provider-url"
+    "url": "https://github.com/tbremer/vscode-copy-git-url"
   },
   "engines": {
     "vscode": "^1.105.0"
   },
+  "icon": "icon.png",
   "categories": [
     "Other"
   ],
